@@ -1,4 +1,5 @@
-BiznaTrack 
+**BiznaTrack **
+
 **BiznaTrack** is a comprehensive business management system designed to streamline operations, enhance visibility, and improve productivity across departments.  
 It provides a centralized dashboard for managing products, stock levels, users, sales, and reports with a focus on usability, speed, and real-time insights.
 
