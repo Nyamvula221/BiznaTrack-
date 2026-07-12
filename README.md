@@ -1,2 +1,2 @@
 # BiznaTrack-
-An Inventory and Sales Management System
+An Inventory and Sales Management System for small enterprises
